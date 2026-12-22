@@ -1,5 +1,5 @@
-// Laterano Study - Unified Service Worker (Offline Cache & Fresh JSON Sync)
-const CACHE_NAME = 'hihi-chinhta-v2.14-neobrutalism';
+// Laterani Study - Unified Service Worker (Offline Cache & Fresh JSON Sync)
+const CACHE_NAME = 'hihi-chinhta-v2.15-neobrutalism';
 const CACHE_PREFIX = 'hihi-chinhta-';
 const STATIC_ASSETS = [
   './',
@@ -7,7 +7,7 @@ const STATIC_ASSETS = [
   './hihi-monitor.js',
   './index.html',
   './hihi-phiquiz.css',
-  './laterano-pwa.js',
+  './laterani-pwa.js',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png'
